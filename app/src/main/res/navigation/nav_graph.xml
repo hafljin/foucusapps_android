@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Navigation Graph
+    アプリ内の画面遷移を定義する
+
+    【学習ポイント】
+    - startDestinationで最初に表示する画面を指定
+    - actionで画面遷移を定義
+    - argumentで画面間のデータ受け渡しを定義
+-->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/workListFragment">
+
+    <!-- 作業一覧画面 -->
+    <fragment
+        android:id="@+id/workListFragment"
+        android:name="com.example.focuslog.ui.list.WorkListFragment"
+        android:label="@string/app_name"
+        tools:layout="@layout/fragment_work_list">
+
+        <!-- 作業追加画面へ -->
+        <action
+            android:id="@+id/action_workListFragment_to_addWorkFragment"
+            app:destination="@id/addWorkFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+
+        <!-- 作業詳細画面へ -->
+        <action
+            android:id="@+id/action_workListFragment_to_workDetailFragment"
+            app:destination="@id/workDetailFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+
+    </fragment>
+
+    <!-- 作業追加画面 -->
+    <fragment
+        android:id="@+id/addWorkFragment"
+        android:name="com.example.focuslog.ui.add.AddWorkFragment"
+        android:label="@string/add_work_title"
+        tools:layout="@layout/fragment_add_work" />
+
+    <!-- 作業詳細画面 -->
+    <fragment
+        android:id="@+id/workDetailFragment"
+        android:name="com.example.focuslog.ui.detail.WorkDetailFragment"
+        android:label="@string/work_detail_title"
+        tools:layout="@layout/fragment_work_detail">
+
+        <!-- 引数：作業ログID -->
+        <argument
+            android:name="workLogId"
+            app:argType="string" />
+
+    </fragment>
+
+</navigation>

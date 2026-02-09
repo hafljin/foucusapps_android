@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FocusLog</string>
+    
+    <!-- Common -->
+    <string name="save">保存</string>
+    <string name="cancel">キャンセル</string>
+    <string name="delete">削除</string>
+    <string name="edit">編集</string>
+    <string name="back">戻る</string>
+    
+    <!-- Work List Screen -->
+    <string name="today_work_logs">今日の作業ログ</string>
+    <string name="total_focus_time">合計集中時間</string>
+    <string name="minutes_format">%d分</string>
+    <string name="hours_minutes_format">%d時間%d分</string>
+    <string name="no_work_logs">まだ作業ログがありません</string>
+    <string name="add_work">作業を追加</string>
+    
+    <!-- Add Work Screen -->
+    <string name="add_work_title">作業を追加</string>
+    <string name="task_name">作業名</string>
+    <string name="task_name_hint">例：資料作成</string>
+    <string name="memo">メモ</string>
+    <string name="memo_hint">メモを入力（任意）</string>
+    <string name="start_work">開始</string>
+    <string name="end_work">終了</string>
+    <string name="working">作業中...</string>
+    <string name="elapsed_time">経過時間: %s</string>
+    
+    <!-- Detail Screen -->
+    <string name="work_detail_title">作業詳細</string>
+    <string name="start_time">開始時刻</string>
+    <string name="end_time">終了時刻</string>
+    <string name="focus_time">集中時間</string>
+    <string name="not_ended">未終了</string>
+    
+    <!-- Error Messages -->
+    <string name="error_empty_task_name">作業名を入力してください</string>
+    <string name="error_not_started">作業を開始してください</string>
+</resources>
